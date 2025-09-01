@@ -1,10 +1,10 @@
-# main.py
+# main_cli.py
 
 from sentence_transformers import SentenceTransformer
 import json
 import chromadb
 
-client = chromadb.PersistentClient(path="./vector_store")
+client = chromadb.PersistentClient(path="vector_store")
 
 collection = client.get_or_create_collection(name="books")
 
