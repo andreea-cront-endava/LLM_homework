@@ -1,0 +1,17 @@
+.env
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# IDE files
+.idea/
+
+# Vector stores / DB generated
+chroma_db/
+vector_store/
+*.sqlite3
+*.bin
+
+# OS
+.DS_Store

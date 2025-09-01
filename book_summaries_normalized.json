@@ -1,0 +1,113 @@
+[
+  {
+    "id": "7d2155c9-e8fc-4c12-bf66-b5015f8625b3",
+    "text": "Title: 1984\nSummary: A dystopian story about a totalitarian society controlled by surveillance, propaganda, and thought police. Winston Smith, the protagonist, secretly rebels against the system in search of truth and freedom.\nThemes: control, freedom, resistance",
+    "metadata": {
+      "title": "1984",
+      "summary": "A dystopian story about a totalitarian society controlled by surveillance, propaganda, and thought police. Winston Smith, the protagonist, secretly rebels against the system in search of truth and freedom.",
+      "themes":
+        "control,freedom, resistance",
+      "language": "en"
+    }
+  },
+  {
+    "id": "880d5c13-ef5c-49ec-9021-68fa905020ee",
+    "text": "Title: The Hobbit\nSummary: Bilbo Baggins, a peaceful hobbit, is thrust into an epic quest to reclaim a stolen treasure from the dragon Smaug. Along the way, he discovers courage and friendship in a world of adventure.\nThemes: friendship, courage, adventure",
+    "metadata": {
+      "title": "The Hobbit",
+      "summary": "Bilbo Baggins, a peaceful hobbit, is thrust into an epic quest to reclaim a stolen treasure from the dragon Smaug. Along the way, he discovers courage and friendship in a world of adventure.",
+      "themes":
+        "friendship, courage, adventure",
+      "language": "en"
+    }
+  },
+  {
+    "id": "530efb7c-f0e2-4fa2-a3f5-7bba9bb5746c",
+    "text": "Title: To Kill a Mockingbird\nSummary: In a racially divided Southern town, young Scout Finch observes her father's fight for justice as he defends a black man falsely accused of rape.\nThemes: racism, innocence, justice",
+    "metadata": {
+      "title": "To Kill a Mockingbird",
+      "summary": "In a racially divided Southern town, young Scout Finch observes her father's fight for justice as he defends a black man falsely accused of rape.",
+      "themes":
+        "racism, innocence, justice",
+      "language": "en"
+    }
+  },
+  {
+    "id": "0014008b-4aff-4012-9790-94a38a60743b",
+    "text": "Title: Brave New World\nSummary: A futuristic society built on consumerism and engineered happiness suppresses individuality and free thought. Bernard Marx begins to question the system.\nThemes: conformity, technology, freedom",
+    "metadata": {
+      "title": "Brave New World",
+      "summary": "A futuristic society built on consumerism and engineered happiness suppresses individuality and free thought. Bernard Marx begins to question the system.",
+      "themes":
+        "conformity, technology, freedom",
+      "language": "en"
+    }
+  },
+  {
+    "id": "2d9967f0-0ea1-470d-921b-e9253717c41b",
+    "text": "Title: Harry Potter and the Sorcerer's Stone\nSummary: Harry discovers he is a wizard and attends Hogwarts, where he makes new friends and faces the dark legacy of Lord Voldemort.\nThemes: friendship, magic, identity",
+    "metadata": {
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "summary": "Harry discovers he is a wizard and attends Hogwarts, where he makes new friends and faces the dark legacy of Lord Voldemort.",
+      "themes":
+        "friendship, magic, identity",
+      "language": "en"
+    }
+  },
+  {
+    "id": "e14e6bbd-c265-4d53-a9b3-7665a2e6073c",
+    "text": "Title: The Catcher in the Rye\nSummary: Holden Caulfield narrates a few days of his life after being expelled from prep school, sharing his thoughts on society and alienation.\nThemes: identity, adolescence, alienation",
+    "metadata": {
+      "title": "The Catcher in the Rye",
+      "summary": "Holden Caulfield narrates a few days of his life after being expelled from prep school, sharing his thoughts on society and alienation.",
+      "themes":
+        "identity,adolescence,alienation",
+      "language": "en"
+    }
+  },
+  {
+    "id": "622a95dc-18c2-4ee7-8982-68981b758d1d",
+    "text": "Title: The Great Gatsby\nSummary: Nick Carraway witnesses the rise and fall of Jay Gatsby, a mysterious millionaire chasing a lost love in the roaring 1920s.\nThemes: love, illusion, the_american_dream",
+    "metadata": {
+      "title": "The Great Gatsby",
+      "summary": "Nick Carraway witnesses the rise and fall of Jay Gatsby, a mysterious millionaire chasing a lost love in the roaring 1920s.",
+      "themes":
+        "love,illusion,the_american_dream",
+      "language": "en"
+    }
+  },
+  {
+    "id": "dc3c7ccc-413c-47e6-928e-0250858229fd",
+    "text": "Title: Fahrenheit 451\nSummary: In a future society where books are banned and burned, fireman Guy Montag begins to question the system and seeks truth through reading.\nThemes: censorship, knowledge, rebellion",
+    "metadata": {
+      "title": "Fahrenheit 451",
+      "summary": "In a future society where books are banned and burned, fireman Guy Montag begins to question the system and seeks truth through reading.",
+      "themes":
+        "censorship, knowledge, rebellion",
+      "language": "en"
+    }
+  },
+  {
+    "id": "8e13d050-4b7f-42a1-b122-29c5cfdb3da8",
+    "text": "Title: The Fellowship of the Ring\nSummary: Frodo Baggins sets out to destroy a powerful ring with the help of loyal friends and brave warriors, in a battle between good and evil.\nThemes: good_vs_evil, friendship, destiny",
+    "metadata": {
+      "title": "The Fellowship of the Ring",
+      "summary": "Frodo Baggins sets out to destroy a powerful ring with the help of loyal friends and brave warriors, in a battle between good and evil.",
+      "themes": [
+        "good_vs_evil, friendship, destiny"
+      ],
+      "language": "en"
+    }
+  },
+  {
+    "id": "6c662a55-6995-40fd-8623-b62d05aba569",
+    "text": "Title: Animal Farm\nSummary: A group of farm animals overthrow their human master to create a fair society, but soon the pigs become as oppressive as the humans.\nThemes: power, corruption, revolution",
+    "metadata": {
+      "title": "Animal Farm",
+      "summary": "A group of farm animals overthrow their human master to create a fair society, but soon the pigs become as oppressive as the humans.",
+      "themes":
+        "power, corruption, revolution",
+      "language": "en"
+    }
+  }
+]
